@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# Environment files
+.env
+
+# Docker
+*.pid
+
+# WSL / temp
+*.tmp

@@ -125,19 +125,19 @@ Source Code → Build → Artifact → Organized Storage → Nexus Repository
 ## 📸 Evidence
 
 ### Phase 1
-- ![](docs/screenshots/phase-01/phase-01-02-vscode-workspace-open.png)
+![](docs/screenshots/phase-01/phase-01-02-vscode-workspace-open.png)
 
 ### Phase 2
-- ![](docs/screenshots/phase-02/phase-02-02-maven-build-success-and-jar.png)
+![](docs/screenshots/phase-02/phase-02-02-maven-build-success-and-jar.png)
 
 ### Phase 3
-- ![](docs/screenshots/phase-03/phase-03-10-frontend-run-success.png)
+![](docs/screenshots/phase-03/phase-03-10-frontend-run-success.png)
 
 ### Phase 4
-- ![](docs/screenshots/phase-04/phase-04-01-artifacts-overview.png)
+![](docs/screenshots/phase-04/phase-04-01-artifacts-overview.png)
 
 ### Phase 5
-- ![](docs/screenshots/phase-05/phase-05-08-jar-uploaded-to-nexus.png)
+![](docs/screenshots/phase-05/phase-05-08-jar-uploaded-to-nexus.png)
 
 ---
 

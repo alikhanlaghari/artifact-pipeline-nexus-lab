@@ -6,13 +6,13 @@ This project demonstrates a structured DevOps workflow for building and managing
 - Java (Maven)
 - Node.js / React
 - Artifact organization
-- Nexus Repository Manager (upcoming)
+- Nexus Repository Manager (Docker)
 
 ---
 
 ## 🏗️ Architecture Flow
 
-Source Code → Build → Artifact → Organized Storage → Nexus (next phase)
+Source Code → Build → Artifact → Organized Storage → Nexus Repository
 
 ---
 
@@ -32,14 +32,14 @@ Source Code → Build → Artifact → Organized Storage → Nexus (next phase)
 
 ### ✅ Completed
 - Structured lab workspace
-- Integrated multiple repositories
-- Installed and configured toolchain
+- Integrated repositories
+- Installed required tools
 - Fixed WSL + Docker backend issue
 
 ### 📚 Key Learning
-- Environment setup is critical before builds
-- Docker depends on WSL on Windows
-- Difference between CLI tools vs backend services
+- Environment setup is critical
+- Docker depends on WSL (Windows)
+- CLI tools vs backend services
 
 ---
 
@@ -47,60 +47,78 @@ Source Code → Build → Artifact → Organized Storage → Nexus (next phase)
 
 ### ✅ Completed
 - Verified Maven project structure
-- Built Java application using Maven
+- Built Java application
 - Generated `.jar` artifact
-- Executed artifact for validation
-- Organized artifact into `/artifacts/java`
+- Executed `.jar` for validation
+- Organized into `/artifacts/java`
 
 ### 📚 Key Learning
 - `pom.xml` controls build lifecycle
-- `.jar` is the deployable unit
-- Build output vs artifact distinction
-- Artifact organization best practices
+- `.jar` = deployable unit
+- Artifact vs build output
 
 ---
 
 ## ⚛️ Phase 3 — React + Node.js Build
 
 ### ✅ Completed
-- Verified full-stack project structure (frontend + backend)
+- Verified full-stack structure
 - Installed backend dependencies
-- Identified build requirement before backend start
-- Built backend using webpack (`server.bundle.js`)
-- Validated backend running on port 3080
+- Built backend (`server.bundle.js`)
+- Ran backend on port 3080
 - Installed frontend dependencies
-- Ran React frontend on `localhost:3000`
-- Built production frontend (`build/` folder)
-- Organized frontend artifact into `/artifacts/frontend`
-- Organized backend artifact into `/artifacts/backend`
+- Ran frontend on `localhost:3000`
+- Built production frontend (`build/`)
+- Organized artifacts:
+  - `/artifacts/frontend`
+  - `/artifacts/backend`
 
 ### 📚 Key Learning
-- Full-stack apps contain separate frontend and backend pipelines
-- Node backend may require bundling before execution
-- React production artifact is the `build/` folder
-- Multi-artifact systems require structured organization
-- Different technologies produce different artifact formats
+- Frontend & backend pipelines differ
+- React → build folder
+- Node → bundle or runtime
+- Multi-artifact structure is essential
+
+---
+
+## 📂 Phase 4 — Artifact Organization & Cleanup
+
+### ✅ Completed
+- Created structured artifact directories:
+  - `/artifacts/java`
+  - `/artifacts/frontend`
+  - `/artifacts/backend`
+- Cleaned unnecessary files
+- Standardized naming convention
+- Organized screenshots into phase folders
+- Updated README paths
+
+### 📚 Key Learning
+- Clean structure = real DevOps practice
+- Artifact clarity improves maintainability
+- Naming conventions matter in teams
 
 ---
 
 ## 📦 Phase 5 — Nexus Artifact Repository (Docker)
 
 ### ✅ Completed
-- Installed and ran Nexus Repository Manager using Docker
-- Accessed Nexus UI via localhost
-- Completed initial admin setup
+- Pulled Nexus Docker image
+- Ran Nexus container locally
+- Accessed UI (`localhost:8081`)
+- Completed admin setup
 - Created `raw-hosted-lab` repository
-- Uploaded multiple artifact types:
+- Uploaded artifacts:
   - Java `.jar`
-  - Frontend build `.zip`
-  - Backend bundle `.zip`
-- Organized artifacts into structured directories inside Nexus
+  - Frontend `.zip`
+  - Backend `.zip`
+- Verified artifact storage in Nexus
 
 ### 📚 Key Learning
-- Difference between Maven vs Raw repositories
-- Artifact storage strategies for mixed technologies
-- Importance of packaging before uploading artifacts
-- Using Docker to run enterprise DevOps tools locally
+- Raw repo = best for mixed artifacts
+- Maven repo = strict structure (lesson learned)
+- Docker simplifies enterprise tools
+- Artifact storage is core DevOps skill
 
 ---
 
@@ -115,11 +133,17 @@ Source Code → Build → Artifact → Organized Storage → Nexus (next phase)
 ### Phase 3
 - ![](docs/screenshots/phase-03/phase-03-10-frontend-run-success.png)
 
+### Phase 4
+- ![](docs/screenshots/phase-04/phase-04-01-artifacts-overview.png)
+
+### Phase 5
+- ![](docs/screenshots/phase-05/phase-05-08-jar-uploaded-to-nexus.png)
+
 ---
 
 ## 🚀 Next Steps
 
-- Build React + Node.js application
-- Package frontend and backend artifacts
-- Introduce Nexus Repository Manager using Docker
-- Upload and manage artifacts in Nexus
+- Automate build using CI/CD 
+- Push artifacts automatically to Nexus
+- Dockerize applications
+- Deploy from Nexus artifacts

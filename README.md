@@ -60,6 +60,29 @@ Source Code → Build → Artifact → Organized Storage → Nexus (next phase)
 
 ---
 
+## ⚛️ Phase 3 — React + Node.js Build
+
+### ✅ Completed
+- Verified full-stack project structure (frontend + backend)
+- Installed backend dependencies
+- Identified build requirement before backend start
+- Built backend using webpack (`server.bundle.js`)
+- Validated backend running on port 3080
+- Installed frontend dependencies
+- Ran React frontend on `localhost:3000`
+- Built production frontend (`build/` folder)
+- Organized frontend artifact into `/artifacts/frontend`
+- Organized backend artifact into `/artifacts/backend`
+
+### 📚 Key Learning
+- Full-stack apps contain separate frontend and backend pipelines
+- Node backend may require bundling before execution
+- React production artifact is the `build/` folder
+- Multi-artifact systems require structured organization
+- Different technologies produce different artifact formats
+
+---
+
 ## 📸 Evidence
 
 ### Phase 1
@@ -67,6 +90,9 @@ Source Code → Build → Artifact → Organized Storage → Nexus (next phase)
 
 ### Phase 2
 - ![](docs/screenshots/phase-02/phase-02-02-maven-build-success-and-jar.png)
+
+### Phase 3
+- ![](docs/screenshots/phase-03/phase-03-10-frontend-run-success.png)
 
 ---
 

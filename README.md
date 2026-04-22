@@ -83,6 +83,27 @@ Source Code → Build → Artifact → Organized Storage → Nexus (next phase)
 
 ---
 
+## 📦 Phase 5 — Nexus Artifact Repository (Docker)
+
+### ✅ Completed
+- Installed and ran Nexus Repository Manager using Docker
+- Accessed Nexus UI via localhost
+- Completed initial admin setup
+- Created `raw-hosted-lab` repository
+- Uploaded multiple artifact types:
+  - Java `.jar`
+  - Frontend build `.zip`
+  - Backend bundle `.zip`
+- Organized artifacts into structured directories inside Nexus
+
+### 📚 Key Learning
+- Difference between Maven vs Raw repositories
+- Artifact storage strategies for mixed technologies
+- Importance of packaging before uploading artifacts
+- Using Docker to run enterprise DevOps tools locally
+
+---
+
 ## 📸 Evidence
 
 ### Phase 1
